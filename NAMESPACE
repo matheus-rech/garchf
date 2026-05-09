@@ -1,0 +1,4 @@
+export(xgarchf)
+importFrom("stats", "frequency", "ts", "tsp")
+importFrom("utils", "head")
+importFrom("forecast", "forecast")

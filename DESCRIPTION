@@ -1,0 +1,12 @@
+Package: garchf
+Type: Package
+Title: Forecasting with GARCH
+Version: 0.1.0
+Authors@R: person("T.", "Moudiki", , "thierry.moudiki@gmail.com", role = c("aut", "cre"))
+Description: Forecasting with GARCH, using an interface like the forecast package's.
+Imports: forecast, rugarch
+Suggests: fpp2
+License: MIT + file LICENSE
+Encoding: UTF-8
+LazyData: true
+RoxygenNote: 7.3.2
